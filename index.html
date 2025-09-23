@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gibi Online: Turma da Mônica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Turma da Mônica</h1>
+      <p>Gibi Online</p>
+    </header>
+
+    <!-- Capa -->
+    <section id="capa" class="active">
+      <h2>Capa do Gibi</h2>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpQh2m8ibfLNjs7HzbnYWNjB0GZoLUHBJGsVdZ3t0Oopw7RJ-3JlEr-BiNynuC3-4UlqLuIV7WLNXcmygCME0AdJoSgXouKRZZfoRMryThztKibRDmGLVLFBOwpaXCIWW37KAMEsbBWu5h_ndXiVLU1f8wO8aX0VMcnRJ_8FlxRt7A8HQ2OTWEP4GXjwZv/s960/_MN_13_(1988).jpg" alt="Capa do gibi">
+    </section>
+
+    <!-- Página 1 -->
+    <section id="page1">
+      <h2>Página 1</h2>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8K_3PcLVz3On3S57AbDXXQf9Z0qPBE0QJP7nGChvCxkoNMK69sw2I578H_qoybO_ueB4v0aR5ee278cbtLn0kqkiOgawhZPMfhrWmMv_T4g4LPjaQWpB58GGtlv7bLUuuJFVbk1mN8ckWAWdz1aUkTybceNVioWFBUD7t_N1MXRdW7bulGYd2P_SAErXr/s960/-Monica_HQ_Uma_barriga_que_e_uma_joia%20(1).jpg" alt="Página 1">
+    </section>
+
+    <!-- Página 2 -->
+    <section id="page2">
+      <h2>Página 2</h2>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh52FYocAS4tF_75VxCHerUpz63avnGZWrJ65ZZebfzpps3-ups1nD1A2BznCsrUhn6B-60TISsv6Kzg9IIxm8eZTlnLXeGBphIADO0ZS4Ps8yOxvSfj9CpHZTt8aqekhTz-vHOITOwHxBXMZu8t-HUXsHj8nIk7YfxxeRxwbSrParKFSMvN7F3_yhqhWzd/s960/-Monica_HQ_Uma_barriga_que_e_uma_joia%20(2).jpg" alt="Página 2">
+    </section>
+
+    <!-- Página 3 -->
+    <section id="page3">
+      <h2>Página 3</h2>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjT0D8INUWHASKB0RNz3bbaHU1cqXSJZyuRMMr6tgIVJ66nJz391tTa02klpr2MNxle9rdkaEFuvX1e5wfkMeqmN1ZwSB4QkJo3Rlgsy9SSphYRBGYkRHIwHVI90eIW9Nv2BKTRxybWExeWz_A_I2QJ5svg1V4o90SgOzkKg-dcP_dh88jAn2fWa92ebjYc/s960/-Monica_HQ_Uma_barriga_que_e_uma_joia%20(3).jpg" alt="Página 3">
+    </section>
+
+    <!-- Página 4 -->
+    <section id="page4">
+      <h2>Página 4</h2>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgha5mdFFh9CVYBPlFahCVBGGmy-LOHR97nztLIKzKPrVSad79fXvZJXw343V_LLiKrlklaga3PDcajjjqJCT95mMzkQMaqgAP8OZnT_vycbx5cltNT2C40oDXN9GofAHW2NGOBiCzujIf5qdzLKkHJoJUFinOP3EO_YnRvNmtTexhl4eXT1tAo_2bkdQgP/s960/-Monica_HQ_Uma_barriga_que_e_uma_joia%20(4).jpg" alt="Página 4">
+    </section>
+    
+    <!-- Página 5 -->
+    <section id="page5">
+      <h2>Página 5</h2>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifH11lnL8WLFHr3HFN809qLtvmBOFlu5QbWKJFUAypVmOmTnErgrLKrG2GhAQ0CpMKy_llpMCEUViFsDoEpwMvA7NHh-kdiG-BRjq2dkl7nznvfJwdK2AUbIwpwXZ2xqRsVtBwwU9g0svE7w5-SA8tV7Y9wwJnw9V2Q3DWXnMeuf2kVL0PBcvoO6WaPYJX/s960/-Monica_HQ_Uma_barriga_que_e_uma_joia%20(5).jpg" alt="Página 5">
+    </section>
+
+    <div class="navigation">
+      <button class="nav-btn" onclick="prevPage()">Anterior</button>
+      <button class="nav-btn" onclick="nextPage()">Próximo</button>
+    </div>
+
+    <footer>
+      <p>Gibi Online - Turma da Mônica &copy; 2025</p>
+    </footer>
+  </div>
+
+  <script>
+    let currentPage = 0; // 0 = capa
+    const totalPages = 5; // agora vai até a página 5
+
+    function showPage(page) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      if (page === 0) {
+        document.querySelector("#capa").classList.add("active");
+      } else {
+        document.querySelector("#page" + page).classList.add("active");
+      }
+    }
+
+    function nextPage() {
+      if (currentPage < totalPages) {
+        currentPage++;
+        showPage(currentPage);
+      }
+    }
+
+    function prevPage() {
+      if (currentPage > 0) {
+        currentPage--;
+        showPage(currentPage);
+      }
+    }
+  </script>
+</body>
+</html>

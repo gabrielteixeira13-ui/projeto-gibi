@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+  
+    /* impede barra de rolagem */
+    overflow: hidden;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    border: 3px solid #000;
+  }
+  
+  header {
+    background: linear-gradient(135deg, #2c3e50, #4a69bd);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #f1c40f;
+  }
+  
+  header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 0 #000;
+  }
+  
+  header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+  }
+  
+  section {
+    display: none;
+    padding: 20px;
+    text-align: center;
+  }
+  section.active {
+    display: block;
+  }
+  
+  section img {
+    width: auto; /* mantém proporção natural */
+    max-width: 60%; /* limita à largura da tela */
+    height: auto; /* ajusta a altura automaticamente */
+    max-height: 60vh; /* não ultrapassa a altura da tela */
+    object-fit: contain; /* garante que nunca corte */
+    border: 2px solid #000;
+    border-radius: 5px;
+    box-shadow: 3px 2px 0 rgba(0,0,0,0.2);
+  }
+  
+  .navigation {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-top: 3px solid #ddd;
+  }
+  
+  .nav-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    border: 2px solid #000;
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .nav-btn:hover {
+    background-color: #2980b9;
+    transform: translateY(-3px);
+    box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.2);
+  }
+  
+  footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+  }
+  
